@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Account Management",
+    "content": "Users can manage their account settings from the Settings menu. To access your account settings, click on your profile icon in the top right corner and select 'Account Settings'. From here, you can update your personal information, change your password, set up two-factor authentication, and manage your connected devices. For security purposes, we recommend updating your password every 90 days. You can also view your login history and active sessions from the security section."
+  },
+  {
+    "title": "Password Reset Guide",
+    "content": "If you forgot your password, you can reset it by visiting the login page and clicking 'Forgot Password?'. Enter the email address associated with your account. We'll send you a password reset link via email. Click the link in the email to be taken to a secure page where you can create a new password. The reset link expires after 24 hours for security reasons. Passwords must be at least 12 characters long and include uppercase letters, numbers, and special characters. If you don't receive the reset email, check your spam folder or contact our support team."
+  },
+  {
+    "title": "Two-Factor Authentication",
+    "content": "Two-factor authentication (2FA) adds an extra layer of security to your account. After entering your password, you'll be asked for a verification code from your authenticator app or sent to your phone. To enable 2FA, go to Settings > Security > Two-Factor Authentication. Choose your preferred method: authenticator app or SMS. We recommend using an authenticator app like Google Authenticator or Microsoft Authenticator for better security. Save your backup codes in a safe location in case you lose access to your authentication method."
+  },
+  {
+    "title": "Data Privacy and Security",
+    "content": "We take your privacy seriously. All data is encrypted both in transit and at rest using industry-standard encryption protocols. We comply with GDPR, CCPA, and other data protection regulations. Your personal information is never sold to third parties. You can request a copy of your data or ask for deletion by contacting our privacy team. We perform regular security audits and penetration testing to ensure the integrity of our systems. For more information about our privacy practices, please review our complete Privacy Policy on our website."
+  },
+  {
+    "title": "Billing and Subscriptions",
+    "content": "You can manage your subscription from Settings > Billing. We offer monthly and annual billing options. Annual subscriptions save 20% compared to monthly billing. You can upgrade or downgrade your plan anytime, and changes take effect at the next billing cycle. We accept all major credit cards and PayPal. If you cancel your subscription, you'll lose access to premium features at the end of your current billing period. You can view all invoices and download receipts from your billing history. For questions about charges, contact our billing support team."
+  },
+  {
+    "title": "Profile Customization",
+    "content": "Customize your profile to reflect your preferences. You can upload a profile picture, add a bio, and set your display name. From Settings > Profile, you can also choose your language preferences, timezone, and theme (light or dark mode). Set your notification preferences to control what updates you receive via email. You can mark your profile as public or private to control who can see your information. Your profile URL can be customized with a custom username if available. All profile changes are saved automatically."
+  },
+  {
+    "title": "Device Management",
+    "content": "View and manage all devices connected to your account in Settings > Security > Devices. This shows all devices that have logged into your account with their approximate location and last access time. You can remotely log out of any device if you recognize suspicious activity. For added security, you can set device trust levels. Enable notifications for new device logins. If you notice an unfamiliar device, change your password immediately and enable two-factor authentication. You can restrict access to your account to only trusted devices."
+  },
+  {
+    "title": "Notification Settings",
+    "content": "Control what notifications you receive by going to Settings > Notifications. Choose to receive notifications via email, in-app, or both. You can set quiet hours when you don't want to receive notifications. Subscribe to specific notification categories like account updates, security alerts, product news, and special offers. Critical security notifications cannot be disabled. Enable push notifications on mobile for real-time alerts. You can adjust notification frequency to daily digest, weekly summary, or real-time for different types of alerts."
+  },
+  {
+    "title": "Accessibility Features",
+    "content": "We're committed to making our platform accessible to everyone. We support screen readers including NVDA and JAWS. High contrast mode is available in Settings > Accessibility. Keyboard navigation is fully supported throughout the platform. We support text size adjustment and dyslexia-friendly fonts. Closed captions are available for video content. Color indicators are supplemented with text labels. Our platform complies with WCAG 2.1 AA standards. If you encounter any accessibility issues, please report them to our accessibility team who can provide assistance."
+  },
+  {
+    "title": "API Documentation",
+    "content": "Developers can access our REST API to build custom integrations. API keys can be generated from Settings > Developer > API Keys. Each API key has rate limits of 1000 requests per hour for standard accounts and 5000 for premium accounts. We provide comprehensive documentation with code examples in Python, JavaScript, and cURL. Implement proper error handling as APIs may return rate limit errors. All API calls must use HTTPS and include authentication headers. Webhook support is available for real-time notifications. Test your integration on our sandbox environment before deploying to production."
+  },
+  {
+    "title": "Team Collaboration Features",
+    "content": "Invite team members to collaborate on projects. From Settings > Team, click 'Invite Members' and enter their email address. Assign roles: Owner, Admin, Editor, or Viewer. Owners and Admins can manage team settings and member access. Editors can create and modify content. Viewers have read-only access. Track team activity in the audit log. Set up team-level security policies and SSO integration for enterprise accounts. Unlimited team members are supported on premium plans. Removed members lose access immediately but can be re-invited. Team billing is available for organizations."
+  }
+]

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRUEAILAB GenAI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>🤖 TRUEAILAB GenAI Assistant</h1>
+                <p class="subtitle">Powered by RAG • Retrieval-Augmented Generation</p>
+            </div>
+            <button id="newChatBtn" class="btn btn-secondary">New Chat</button>
+        </header>
+
+        <main class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="welcome-message">
+                    <h2>Welcome to TRUEAILAB Assistant</h2>
+                    <p>Ask me questions about the topics in our knowledge base. I'll search for relevant information and provide grounded answers.</p>
+                    <div class="tips">
+                        <h3>Tips:</h3>
+                        <ul>
+                            <li>Ask specific questions for better results</li>
+                            <li>Your conversation history is maintained during this session</li>
+                            <li>Each answer is based on retrieved context from our knowledge base</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <form id="chatForm">
+                    <div class="input-wrapper">
+                        <input
+                            type="text"
+                            id="messageInput"
+                            placeholder="Ask me anything..."
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="sendBtn" class="btn btn-primary">
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                    <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                        <span class="spinner"></span> Thinking...
+                    </div>
+                </form>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Session ID: <span id="sessionId"></span> • <a href="#" onclick="showInfo()">About</a></p>
+        </footer>
+    </div>
+
+    <!-- Modal for information -->
+    <div id="infoModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeInfo()">&times;</span>
+            <h2>About TRUEAILAB Assistant</h2>
+            <p><strong>Technology Stack:</strong></p>
+            <ul>
+                <li>Backend: Python FastAPI</li>
+                <li>Frontend: HTML, CSS, JavaScript</li>
+                <li>Vector Storage: ChromaDB / In-Memory</li>
+                <li>Embeddings: OpenAI / Gemini</li>
+                <li>LLM: OpenAI / Gemini / Claude / Mistral</li>
+            </ul>
+            <p><strong>Features:</strong></p>
+            <ul>
+                <li>Retrieval-Augmented Generation (RAG)</li>
+                <li>Cosine Similarity Search</li>
+                <li>Conversation History Management</li>
+                <li>Error Handling & Fallback Responses</li>
+            </ul>
+            <button class="btn btn-primary" onclick="closeInfo()">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
